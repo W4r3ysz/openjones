@@ -20,4 +20,4 @@ Build
 
   ![img](https://i.imgur.com/Ap7oVtL.png)
 
-Requires Java JDK and NetBeans IDE.
+Requires Java JDK 8+ and NetBeans IDE.
