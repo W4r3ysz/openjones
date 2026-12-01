@@ -19,3 +19,5 @@ Build
   * For Single Player use GUI.java
 
   ![img](https://i.imgur.com/Ap7oVtL.png)
+
+Requires Java JDK 8+ and NetBeans IDE.
